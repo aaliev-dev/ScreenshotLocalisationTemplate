@@ -1,0 +1,1524 @@
+{
+  "appstore": {
+    "en-US": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "en-GB": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "en-AU": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "en-CA": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "ar-SA": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "ca": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "zh-Hans": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "zh-Hant": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "cs": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "da": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "nl-NL": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "fi": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "fr-FR": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "fr-CA": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "de-DE": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "hu": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "id": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "it": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "ja": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "ko": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "no": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "pl": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "pt-BR": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "pt-PT": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "ru": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "sk": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "es-MX": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "es-ES": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "sv": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "th": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "tr": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "uk": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "vi": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "el": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "he": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "hi": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "hr": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "ms": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    },
+
+    "ro": {
+      "screenshot_01": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_02": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_03": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_04": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_05": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      },
+      "screenshot_06": {
+        "title": { "$type": "string", "$value": "" },
+        "description_1": { "$type": "string", "$value": "" },
+        "description_2": { "$type": "string", "$value": "" },
+        "description_3": { "$type": "string", "$value": "" }
+      }
+    }
+  }
+}
