@@ -1,6 +1,6 @@
 This JSON is a localization-ready template for App Store screenshots.
 
-At the top level, it has one key: appstore. Inside appstore, each key is a locale code (for example en-US, fr-FR, ar-SA, etc.). Each locale object contains the same set of screenshot entries: screenshot_01 through screenshot_06.
+At the top level, it has one key: appstore. Inside appstore, each key is a locale code (for example en-US, fr-FR, ar-SA, etc.). Each locale object contains the same set of screenshot entries: screenshot_01 through screenshot_08.
 
 Each screenshot_0X object contains:
 
